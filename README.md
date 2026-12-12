@@ -150,3 +150,5 @@ curl -o NUL -w "%{http_code}" http://127.0.0.1:3000/sub/does-not-exist
 - Northflank 控制台：<https://app.northflank.com/t>
 - sing-box 客户端配置生成参考：仓库冒烟测试里校验的 `vless + ws + tls` 结构
 - 类似部署思路：[Northflank+Cloudflare 免费 VPS 教程（B 站）](https://www.bilibili.com/video/BV1SCfpBtEei/)
+-相关安装视频： https://www.youtube.com/watch?v=tlVvV8SOiDQ
+-对应的博客地址：https://blog.imxiaohe.com/2026/11/1.html
